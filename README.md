@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 jbuilder = { git = "https://github.com/Bindles/jbuilder-rs" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
